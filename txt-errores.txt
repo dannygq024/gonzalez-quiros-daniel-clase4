@@ -1,0 +1,16 @@
+comentario en el App.js // guarda en localStorage porque si
+ // en 2024 esto solo cargaba usuarios pero ahora hace mas cosas
+
+ en la liena 308 de app.js 
+ <button className={x === 'registro' ? 'on' : ''}     onClick={() => { setX('registro'); setM(''); }}>
+This line has a length of 113. Maximum allowed is 100  (este es el error) hay demasiado espacio en l
+
+liena 373 de app.js
+ 373:31   error    `span` must be placed on a new line en la 
+  <div className="card"><span>Catalogos</span><strong>{totalCatalogos}</strong></div>
+  el error esta en que esta todo pegado, en una sola linea y debe de ir en otra 
+
+en la 375 de app.js
+ 375:58   error    `{montoTotal.toFixed(2)}` must be placed on a new line  
+  <div className="card"><span>Monto</span><strong>${montoTotal.toFixed(2)}</strong></div>
+  Debe de ir en una nueva linea 
